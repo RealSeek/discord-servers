@@ -1,31 +1,31 @@
 [
     {
         "hostname": "canary.discord.com",
-        "ip": "162.159.128.233"
+        "ip": "162.159.137.232"
     },
     {
         "hostname": "cdn.discordapp.com",
-        "ip": "162.159.129.233"
+        "ip": "162.159.133.233"
     },
     {
         "hostname": "dis.gd",
-        "ip": "104.18.37.76"
+        "ip": "172.64.150.180"
     },
     {
         "hostname": "discord-attachments-uploads-prd.storage.googleapis.com",
-        "ip": "34.153.2.27"
+        "ip": "142.251.40.123"
     },
     {
         "hostname": "discord.co",
-        "ip": "104.17.117.93"
+        "ip": "104.17.51.93"
     },
     {
         "hostname": "discord.com",
-        "ip": "162.159.135.232"
+        "ip": "162.159.137.232"
     },
     {
         "hostname": "discord.design",
-        "ip": "104.21.80.173"
+        "ip": "172.67.152.113"
     },
     {
         "hostname": "discord.dev",
@@ -33,7 +33,7 @@
     },
     {
         "hostname": "discord.gg",
-        "ip": "162.159.135.234"
+        "ip": "162.159.130.234"
     },
     {
         "hostname": "discord.gift",
@@ -41,15 +41,15 @@
     },
     {
         "hostname": "discord.gifts",
-        "ip": "104.21.82.160"
+        "ip": "172.67.159.89"
     },
     {
         "hostname": "discord.media",
-        "ip": "162.159.130.235"
+        "ip": "162.159.138.234"
     },
     {
         "hostname": "discord.new",
-        "ip": "172.67.191.5"
+        "ip": "104.21.89.187"
     },
     {
         "hostname": "discord.store",
@@ -81,7 +81,7 @@
     },
     {
         "hostname": "discordstatus.com",
-        "ip": "18.161.6.72"
+        "ip": "65.8.20.87"
     },
     {
         "hostname": "finland14000.discord.gg",
@@ -677,15 +677,15 @@
     },
     {
         "hostname": "images-ext-1.discordapp.net",
-        "ip": "162.159.134.232"
+        "ip": "162.159.129.232"
     },
     {
         "hostname": "images-ext-2.discordapp.net",
-        "ip": "162.159.130.232"
+        "ip": "162.159.129.232"
     },
     {
         "hostname": "media.discordapp.net",
-        "ip": "162.159.133.232"
+        "ip": "162.159.128.232"
     },
     {
         "hostname": "ptb.discord.com",
@@ -694,18 +694,6 @@
     {
         "hostname": "santiago11000.discord.gg",
         "ip": "34.0.61.63"
-    },
-    {
-        "hostname": "santiago11001.discord.gg",
-        "ip": "34.0.59.206"
-    },
-    {
-        "hostname": "santiago11002.discord.gg",
-        "ip": "34.0.52.38"
-    },
-    {
-        "hostname": "santiago11003.discord.gg",
-        "ip": "34.0.51.220"
     },
     {
         "hostname": "santiago11004.discord.gg",
@@ -722,10 +710,6 @@
     {
         "hostname": "santiago11007.discord.gg",
         "ip": "34.0.57.107"
-    },
-    {
-        "hostname": "santiago11008.discord.gg",
-        "ip": "34.0.48.38"
     },
     {
         "hostname": "santiago11009.discord.gg",
@@ -1512,16 +1496,8 @@
         "ip": "35.215.108.111"
     },
     {
-        "hostname": "stage-scale10023.discord.gg",
-        "ip": "35.215.85.252"
-    },
-    {
         "hostname": "stage-scale10024.discord.gg",
         "ip": "35.215.83.0"
-    },
-    {
-        "hostname": "stage-scale10025.discord.gg",
-        "ip": "35.215.66.109"
     },
     {
         "hostname": "stage-scale10026.discord.gg",
@@ -1668,10 +1644,6 @@
         "ip": "34.0.148.187"
     },
     {
-        "hostname": "us-south12014.discord.gg",
-        "ip": "34.0.144.13"
-    },
-    {
         "hostname": "us-south12015.discord.gg",
         "ip": "34.0.131.252"
     },
@@ -1710,10 +1682,6 @@
     {
         "hostname": "us-south12024.discord.gg",
         "ip": "34.0.148.151"
-    },
-    {
-        "hostname": "us-south12025.discord.gg",
-        "ip": "34.0.156.214"
     },
     {
         "hostname": "us-south12026.discord.gg",

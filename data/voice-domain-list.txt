@@ -147,14 +147,10 @@ finland14145.discord.gg
 finland14146.discord.gg
 finland14147.discord.gg
 santiago11000.discord.gg
-santiago11001.discord.gg
-santiago11002.discord.gg
-santiago11003.discord.gg
 santiago11004.discord.gg
 santiago11005.discord.gg
 santiago11006.discord.gg
 santiago11007.discord.gg
-santiago11008.discord.gg
 santiago11009.discord.gg
 santiago11010.discord.gg
 santiago11011.discord.gg
@@ -350,9 +346,7 @@ south-korea13107.discord.gg
 stage-scale10020.discord.gg
 stage-scale10021.discord.gg
 stage-scale10022.discord.gg
-stage-scale10023.discord.gg
 stage-scale10024.discord.gg
-stage-scale10025.discord.gg
 stage-scale10026.discord.gg
 stage-scale10027.discord.gg
 stage-scale10028.discord.gg
@@ -389,7 +383,6 @@ us-south12010.discord.gg
 us-south12011.discord.gg
 us-south12012.discord.gg
 us-south12013.discord.gg
-us-south12014.discord.gg
 us-south12015.discord.gg
 us-south12016.discord.gg
 us-south12017.discord.gg
@@ -400,7 +393,6 @@ us-south12021.discord.gg
 us-south12022.discord.gg
 us-south12023.discord.gg
 us-south12024.discord.gg
-us-south12025.discord.gg
 us-south12026.discord.gg
 us-south12027.discord.gg
 us-south12028.discord.gg
