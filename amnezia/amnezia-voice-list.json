@@ -596,6 +596,14 @@
         "ip": "34.0.61.63"
     },
     {
+        "hostname": "santiago11001.discord.gg",
+        "ip": "34.0.59.206"
+    },
+    {
+        "hostname": "santiago11002.discord.gg",
+        "ip": "34.0.52.38"
+    },
+    {
         "hostname": "santiago11003.discord.gg",
         "ip": "34.0.51.220"
     },
@@ -730,6 +738,10 @@
     {
         "hostname": "santiago11036.discord.gg",
         "ip": "34.0.56.6"
+    },
+    {
+        "hostname": "santiago11037.discord.gg",
+        "ip": "34.0.63.133"
     },
     {
         "hostname": "santiago11038.discord.gg",
@@ -1386,6 +1398,10 @@
     {
         "hostname": "stage-scale10020.discord.gg",
         "ip": "35.215.78.86"
+    },
+    {
+        "hostname": "stage-scale10021.discord.gg",
+        "ip": "34.4.28.170"
     },
     {
         "hostname": "stage-scale10022.discord.gg",

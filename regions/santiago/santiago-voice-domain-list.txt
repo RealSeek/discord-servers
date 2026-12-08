@@ -1,4 +1,6 @@
 santiago11000.discord.gg
+santiago11001.discord.gg
+santiago11002.discord.gg
 santiago11003.discord.gg
 santiago11004.discord.gg
 santiago11005.discord.gg
@@ -33,4 +35,5 @@ santiago11033.discord.gg
 santiago11034.discord.gg
 santiago11035.discord.gg
 santiago11036.discord.gg
+santiago11037.discord.gg
 santiago11038.discord.gg
