@@ -156,10 +156,6 @@
         "ip": "34.0.150.147"
     },
     {
-        "hostname": "us-south12039.discord.gg",
-        "ip": "34.0.144.143"
-    },
-    {
         "hostname": "us-south12040.discord.gg",
         "ip": "34.0.130.183"
     },
@@ -176,15 +172,7 @@
         "ip": "34.0.141.18"
     },
     {
-        "hostname": "us-south12044.discord.gg",
-        "ip": "34.0.152.30"
-    },
-    {
         "hostname": "us-south12045.discord.gg",
         "ip": "34.0.129.122"
-    },
-    {
-        "hostname": "us-south12046.discord.gg",
-        "ip": "34.0.141.54"
     }
 ]
