@@ -48,12 +48,24 @@
         "ip": "35.217.15.161"
     },
     {
+        "hostname": "finland14012.discord.gg",
+        "ip": "35.217.19.49"
+    },
+    {
         "hostname": "finland14013.discord.gg",
         "ip": "35.217.0.232"
     },
     {
+        "hostname": "finland14014.discord.gg",
+        "ip": "35.217.49.127"
+    },
+    {
         "hostname": "finland14015.discord.gg",
         "ip": "35.217.49.12"
+    },
+    {
+        "hostname": "finland14016.discord.gg",
+        "ip": "35.217.18.146"
     },
     {
         "hostname": "finland14017.discord.gg",
@@ -116,8 +128,16 @@
         "ip": "35.217.47.13"
     },
     {
+        "hostname": "finland14032.discord.gg",
+        "ip": "35.217.23.155"
+    },
+    {
         "hostname": "finland14033.discord.gg",
         "ip": "35.217.63.152"
+    },
+    {
+        "hostname": "finland14034.discord.gg",
+        "ip": "35.217.47.71"
     },
     {
         "hostname": "finland14035.discord.gg",
@@ -152,8 +172,16 @@
         "ip": "35.217.38.111"
     },
     {
+        "hostname": "finland14043.discord.gg",
+        "ip": "35.217.32.212"
+    },
+    {
         "hostname": "finland14044.discord.gg",
         "ip": "35.217.24.159"
+    },
+    {
+        "hostname": "finland14045.discord.gg",
+        "ip": "35.217.51.30"
     },
     {
         "hostname": "finland14046.discord.gg",
@@ -168,6 +196,10 @@
         "ip": "35.217.3.191"
     },
     {
+        "hostname": "finland14049.discord.gg",
+        "ip": "35.217.6.157"
+    },
+    {
         "hostname": "finland14050.discord.gg",
         "ip": "35.217.35.100"
     },
@@ -178,6 +210,14 @@
     {
         "hostname": "finland14052.discord.gg",
         "ip": "35.217.6.54"
+    },
+    {
+        "hostname": "finland14053.discord.gg",
+        "ip": "35.217.13.102"
+    },
+    {
+        "hostname": "finland14054.discord.gg",
+        "ip": "35.217.34.78"
     },
     {
         "hostname": "finland14055.discord.gg",
@@ -244,8 +284,24 @@
         "ip": "35.217.53.23"
     },
     {
+        "hostname": "finland14071.discord.gg",
+        "ip": "35.217.58.188"
+    },
+    {
+        "hostname": "finland14072.discord.gg",
+        "ip": "35.217.22.66"
+    },
+    {
         "hostname": "finland14073.discord.gg",
         "ip": "35.217.36.87"
+    },
+    {
+        "hostname": "finland14074.discord.gg",
+        "ip": "35.217.34.169"
+    },
+    {
+        "hostname": "finland14075.discord.gg",
+        "ip": "35.217.57.150"
     },
     {
         "hostname": "finland14076.discord.gg",
@@ -276,6 +332,10 @@
         "ip": "35.217.43.188"
     },
     {
+        "hostname": "finland14083.discord.gg",
+        "ip": "35.217.3.153"
+    },
+    {
         "hostname": "finland14084.discord.gg",
         "ip": "35.217.38.5"
     },
@@ -286,6 +346,10 @@
     {
         "hostname": "finland14086.discord.gg",
         "ip": "35.217.7.100"
+    },
+    {
+        "hostname": "finland14087.discord.gg",
+        "ip": "35.217.60.132"
     },
     {
         "hostname": "finland14088.discord.gg",
@@ -312,6 +376,10 @@
         "ip": "35.217.0.212"
     },
     {
+        "hostname": "finland14094.discord.gg",
+        "ip": "35.217.3.118"
+    },
+    {
         "hostname": "finland14095.discord.gg",
         "ip": "35.217.8.239"
     },
@@ -328,6 +396,14 @@
         "ip": "35.217.27.183"
     },
     {
+        "hostname": "finland14099.discord.gg",
+        "ip": "35.217.42.232"
+    },
+    {
+        "hostname": "finland14100.discord.gg",
+        "ip": "35.217.18.60"
+    },
+    {
         "hostname": "finland14101.discord.gg",
         "ip": "35.217.63.244"
     },
@@ -336,8 +412,16 @@
         "ip": "35.217.17.242"
     },
     {
+        "hostname": "finland14103.discord.gg",
+        "ip": "35.217.29.235"
+    },
+    {
         "hostname": "finland14104.discord.gg",
         "ip": "35.217.14.107"
+    },
+    {
+        "hostname": "finland14105.discord.gg",
+        "ip": "35.217.7.21"
     },
     {
         "hostname": "finland14106.discord.gg",
@@ -354,6 +438,10 @@
     {
         "hostname": "finland14109.discord.gg",
         "ip": "35.217.48.96"
+    },
+    {
+        "hostname": "finland14110.discord.gg",
+        "ip": "35.217.61.188"
     },
     {
         "hostname": "finland14111.discord.gg",
@@ -376,6 +464,10 @@
         "ip": "35.217.25.158"
     },
     {
+        "hostname": "finland14116.discord.gg",
+        "ip": "35.217.1.249"
+    },
+    {
         "hostname": "finland14117.discord.gg",
         "ip": "35.217.14.121"
     },
@@ -392,6 +484,10 @@
         "ip": "35.217.53.82"
     },
     {
+        "hostname": "finland14121.discord.gg",
+        "ip": "35.217.60.176"
+    },
+    {
         "hostname": "finland14122.discord.gg",
         "ip": "35.217.62.197"
     },
@@ -400,12 +496,20 @@
         "ip": "35.217.45.215"
     },
     {
+        "hostname": "finland14124.discord.gg",
+        "ip": "35.217.60.29"
+    },
+    {
         "hostname": "finland14125.discord.gg",
         "ip": "35.217.56.82"
     },
     {
         "hostname": "finland14126.discord.gg",
         "ip": "35.217.39.135"
+    },
+    {
+        "hostname": "finland14127.discord.gg",
+        "ip": "35.217.49.22"
     },
     {
         "hostname": "finland14128.discord.gg",
@@ -456,12 +560,20 @@
         "ip": "35.217.10.28"
     },
     {
+        "hostname": "finland14140.discord.gg",
+        "ip": "35.217.31.203"
+    },
+    {
         "hostname": "finland14141.discord.gg",
         "ip": "35.217.43.201"
     },
     {
         "hostname": "finland14142.discord.gg",
         "ip": "35.217.42.66"
+    },
+    {
+        "hostname": "finland14143.discord.gg",
+        "ip": "35.217.37.201"
     },
     {
         "hostname": "finland14144.discord.gg",
